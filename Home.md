@@ -1,0 +1,2 @@
+- [Errbot](http://errbot.io/en/latest)
+- [errbotio/errbot](https://github.com/errbotio/errbot)
