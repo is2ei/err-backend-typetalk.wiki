@@ -1,2 +1,3 @@
 - [Errbot](http://errbot.io/en/latest)
 - [errbotio/errbot](https://github.com/errbotio/errbot)
+- [gbin/err-backend-discord](https://github.com/gbin/err-backend-discord)
