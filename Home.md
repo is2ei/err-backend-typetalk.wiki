@@ -1,3 +1,4 @@
 - [Errbot](http://errbot.io/en/latest)
+- [Plugin development](http://errbot.io/en/latest/user_guide/plugin_development/index.html)
 - [errbotio/errbot](https://github.com/errbotio/errbot)
 - [gbin/err-backend-discord](https://github.com/gbin/err-backend-discord)
